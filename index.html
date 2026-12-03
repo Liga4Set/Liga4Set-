@@ -239,6 +239,21 @@ body {
   line-height: 1.05;
 }
 
+
+.league-note {
+  margin: -4px 0 16px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--gold);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.7);
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text);
+}
+@media (max-width: 600px) {
+  .league-note { font-size: 12px; padding: 9px 12px; margin-bottom: 14px; }
+}
+
 .page-hero-subtitle {
   font-size: 12px;
   color: var(--muted);
@@ -6026,6 +6041,7 @@ const isLive = currentLiga === 'Cocar26C';
 
   document.getElementById('page-liga').innerHTML = `
     ${pageHeroHTML('Liga Padel Cuarto Set', 'Clasificación y fixture por división')}
+    <div class="league-note">Liga de amigos, apoderados y ex apoderados del Colegio Padre Hurtado y Juanita de los Andes. Sin fines de lucro.</div>
 
     <div class="page-toolbar">
   <div class="page-toolbar-left">
