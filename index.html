@@ -6147,7 +6147,7 @@ const prevIsReplacement = idx > 0
           <div class="ad-card">
             <div class="ad-kicker">Sponsor oficial</div>
             <div class="ad-title">Tu marca aquí</div>
-            <div class="ad-text">Conecta con la comunidad LIG.</div>
+            <div class="ad-text">Conecta con la comunidad 4Set.</div>
           </div>
 
           <div class="ad-card">
@@ -6159,7 +6159,7 @@ const prevIsReplacement = idx > 0
           <div class="ad-card">
   <div class="ad-kicker">Promoción especial</div>
   <div class="ad-title">Oferta para jugadores</div>
-  <div class="ad-text">Activa beneficios exclusivos para la comunidad LIG.</div>
+  <div class="ad-text">Activa beneficios exclusivos para la comunidad 4Set.</div>
 </div>
         </div>
       </div>
@@ -7310,7 +7310,7 @@ function renderStats() {
   const pct3 = n(row.pct_3s);
 
   document.getElementById('page-stats').innerHTML = `
-    ${pageHeroHTML('LIG Stats', 'Radiografía competitiva de la liga')}
+    ${pageHeroHTML('4Set Stats', 'Radiografía competitiva de la liga')}
 
     <div class="page-toolbar">
       <div class="page-toolbar-left">
@@ -7390,7 +7390,7 @@ function renderStats() {
 
         <div class="stats-kpi-card highlight">
           <div>
-            <div class="stats-kpi-label">Índice LIG</div>
+            <div class="stats-kpi-label">Índice 4Set</div>
             <div class="stats-kpi-value">${fmtInt(score)}</div>
             <div class="stats-kpi-sub">${row.competitive_label || 'Sin datos'}</div>
           </div>
@@ -7631,7 +7631,7 @@ function renderJugadores() {
 
   if (!ENABLE_LIG_PLAYERS) {
     page.innerHTML = `
-      ${pageHeroHTML('LIG Players', 'Hoja de vida competitiva del jugador')}
+      ${pageHeroHTML('4Set Players', 'Hoja de vida competitiva del jugador')}
       <div class="coming-soon">Próximamente</div>
     `;
     return;
@@ -7639,7 +7639,7 @@ function renderJugadores() {
 
   if (!playerProfiles || playerProfiles.length === 0) {
     page.innerHTML = `
-      ${pageHeroHTML('LIG Players', 'Hoja de vida competitiva del jugador')}
+      ${pageHeroHTML('4Set Players', 'Hoja de vida competitiva del jugador')}
       <div class="rank-empty">No hay perfiles de jugador disponibles.</div>
     `;
     return;
@@ -7663,7 +7663,7 @@ function renderJugadores() {
   const rachaClass = String(p.racha_actual || '').startsWith('W') ? 'rank-racha-w' : 'rank-racha-l';
 
   page.innerHTML = `
-    ${pageHeroHTML('LIG Players', 'Hoja de vida competitiva del jugador')}
+    ${pageHeroHTML('4Set Players', 'Hoja de vida competitiva del jugador')}
 
     <div class="page-toolbar">
       <div class="page-toolbar-left">
@@ -7695,7 +7695,7 @@ function renderJugadores() {
       <div class="player-profile-side">
         <div class="profile-rank-metric top">
           <div class="profile-rank-number">${ordinalPosition(p.rank_position)}</div>
-          <div class="profile-rank-label">LIG RNK</div>
+          <div class="profile-rank-label">4Set RNK</div>
         </div>
 
         <div class="profile-rank-metric bottom">
@@ -7707,7 +7707,7 @@ function renderJugadores() {
 
     ${currentSeasonContextsHTML(p.player)}
 
-<div class="profile-block-title">LIG Stats (Histórico)</div>
+<div class="profile-block-title">4Set Stats (Histórico)</div>
 <div class="profile-kpi-grid profile-kpi-grid-6 career">
   ${profileKpi(
   'Match G-P',
@@ -7744,7 +7744,7 @@ ${playerRecentMatchesHTML(p.player)}
         <div class="lig-evolution-panel">
       <div class="lig-evolution-head">
         <div>
-          <div class="lig-evolution-title">Evolución LIG</div>
+          <div class="lig-evolution-title">Evolución 4Set</div>
           <div class="lig-evolution-subtitle">Construcción y defensa de puntos del jugador</div>
         </div>
         <div class="lig-evolution-current">
@@ -7755,7 +7755,7 @@ ${playerRecentMatchesHTML(p.player)}
 
             <div class="lig-evolution-chart-area">
         <div class="lig-evolution-chart-wrap">
-          <div class="lig-chart-y-label">PUNTOS LIG</div>
+          <div class="lig-chart-y-label">PUNTOS 4SET</div>
           <canvas id="ligEvolutionChart"></canvas>
         </div>
 
@@ -8002,7 +8002,7 @@ function renderLigEvolutionChart(p) {
     data: {
       labels: series.labels,
       datasets: [{
-        label: 'Puntos LIG',
+        label: 'Puntos 4Set',
         data: series.values,
         borderColor: '#C8A600',
         backgroundColor: 'rgba(200,166,0,0.16)',
@@ -8052,11 +8052,11 @@ function renderLigEvolutionChart(p) {
               const delta = series.deltas[idx];
 
               if (idx < 14) {
-                return `Total LIG: ${total}`;
+                return `Total 4Set: ${total}`;
               }
 
               const sign = delta > 0 ? '+' : '';
-              return `Total LIG: ${total} (${sign}${formatNum(delta)})`;
+              return `Total 4Set: ${total} (${sign}${formatNum(delta)})`;
             },
             afterLabel: function(item) {
               const idx = item.dataIndex;
